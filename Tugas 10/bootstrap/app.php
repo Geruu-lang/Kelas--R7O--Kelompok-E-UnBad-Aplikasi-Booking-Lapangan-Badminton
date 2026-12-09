@@ -17,6 +17,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->redirectGuestsTo(fn (Request $request) => route('admin.login'));
         // Sudah login tapi membuka halaman login -> ke dashboard
         $middleware->redirectUsersTo(fn (Request $request) => route('admin.dashboard'));
+        $middleware->append(\App\Http\Middleware\HeaderKeamanan::class);
     })
 
     ->withExceptions(function (Exceptions $exceptions): void {

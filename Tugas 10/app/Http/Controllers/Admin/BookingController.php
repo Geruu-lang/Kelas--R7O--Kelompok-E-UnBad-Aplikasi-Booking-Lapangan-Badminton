@@ -75,6 +75,18 @@ class BookingController extends Controller
                     $gagal = 'Hanya booking yang sudah dikonfirmasi yang bisa diselesaikan.';
                     return;
                 }
+
+                $mulaiMain = DB::table('booking_jadwal as bj')
+                    ->join('jadwal as j', 'j.id', '=', 'bj.jadwal_id')
+                    ->where('bj.booking_id', $b->id)
+                    ->selectRaw("MIN(CONCAT(j.tanggal, ' ', j.jam_mulai)) as mulai")
+                    ->value('mulai');
+
+                if (! $mulaiMain || \Carbon\Carbon::parse($mulaiMain)->isFuture()) {
+                    $gagal = 'Booking belum bisa diselesaikan: jam main belum dimulai.';
+                    return;
+                }
+
                 $b->update(['status_booking' => 'selesai']);
                 $pesan = 'Booking ditandai selesai.';
                 return;

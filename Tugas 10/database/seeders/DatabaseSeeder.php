@@ -11,10 +11,16 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // 1. Akun admin awal
+        // 1. Akun admin awal (diambil dari .env, tidak ditulis di kode)
+        $password = env('ADMIN_PASSWORD');
+        if (! $password || strlen($password) < 12) {
+            $this->command->error('Isi ADMIN_PASSWORD di .env (minimal 12 karakter), lalu jalankan ulang.');
+            return;
+        }
+
         Admin::updateOrCreate(
-            ['username' => 'admin'],
-            ['password' => 'admin12345']   // GANTI sebelum deployment!
+            ['username' => env('ADMIN_USERNAME', 'admin')],
+            ['password' => $password]
         );
 
         // 2. Empat lapangan

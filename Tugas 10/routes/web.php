@@ -12,6 +12,7 @@ use App\Http\Controllers\Admin\BookingController as AdminBookingController;
 use App\Http\Controllers\Admin\LapanganController as AdminLapanganController;
 use App\Http\Controllers\Admin\JadwalController as AdminJadwalController;
 use App\Http\Controllers\Admin\LaporanController as AdminLaporanController;
+use App\Http\Controllers\Admin\PengaturanController as AdminPengaturanController;
 
 Route::get('/', [BerandaController::class, 'index'])->name('beranda');
 
@@ -58,6 +59,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         
         Route::get('/laporan', [AdminLaporanController::class, 'index'])->name('laporan');
         Route::get('/laporan/pdf', [AdminLaporanController::class, 'pdf'])->name('laporan.pdf');
+
+        Route::get('/pengaturan', [AdminPengaturanController::class, 'index'])->name('pengaturan');
+        Route::post('/pengaturan', [AdminPengaturanController::class, 'simpan'])->name('pengaturan.simpan');
+        Route::post('/pengaturan/password', [AdminPengaturanController::class, 'password'])->middleware('throttle:5,1')->name('pengaturan.password');
     });
 });
 

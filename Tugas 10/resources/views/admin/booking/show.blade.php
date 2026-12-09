@@ -74,7 +74,7 @@
 
 @if (! $final)
     <div class="mt-4 grid gap-4 lg:grid-cols-2">
-        @if ($b->status_booking === 'dikonfirmasi')
+        @if ($b->status_booking === 'dikonfirmasi' && $pertama && \Carbon\Carbon::parse($pertama->tanggal . ' ' . $pertama->jam_mulai)->isPast())
             <form method="POST" action="{{ route('admin.booking.status', $b) }}" class="rounded-2xl bg-white p-5 shadow-sm"
                   onsubmit="return confirm('Tandai booking ini selesai?')">
                 @csrf

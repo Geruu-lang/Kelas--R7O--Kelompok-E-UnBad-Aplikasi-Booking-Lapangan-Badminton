@@ -22,9 +22,3 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
-/storage/app/private/*
-!/storage/app/private/.gitignore
-/storage/app/public/*
-!/storage/app/public/.gitignore
-/database/*.sqlite
-/database/*.sqlite-journal

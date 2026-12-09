@@ -20,6 +20,7 @@
         ['Kelola Booking',   null,              '/admin/booking',    'admin/booking*',     '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'],
         ['Kelola Pembayaran',null,              '/admin/pembayaran', 'admin/pembayaran*',  '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/>'],
         ['Laporan',          null,              '/admin/laporan',    'admin/laporan*',     '<path d="M6 3h9l4 4v14H6z"/><path d="M9 13h6M9 17h6"/>'],
+                ['Pengaturan', null, '/admin/pengaturan', 'admin/pengaturan*', '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'],
     ];
     $menungguVerifikasi = \App\Models\Pembayaran::where('status_pembayaran', 'menunggu_verifikasi')->count();
 @endphp
