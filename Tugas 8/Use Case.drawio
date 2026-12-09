@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="chbzXzXM2XHJ9fTpGUIO">
+    <mxGraphModel dx="1002" dy="551" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;shapeInside=1;overflow=visible;noLabel=1;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="35" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;noLabel=1;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="20" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-4" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-13" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4721" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="240" />
+            </Array>
+            <mxPoint x="190" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-8" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-15" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" target="dFTd-aXnXE7ft_ytJutT-14" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0621" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="dFTd-aXnXE7ft_ytJutT-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-11" parent="1" style="whiteSpace=wrap;html=1;" value="Melihat Jadwal" vertex="1">
+          <mxGeometry height="60" width="120" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-12" parent="1" style="whiteSpace=wrap;html=1;" value="Melihat Informasi Vanue&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-13" parent="1" style="whiteSpace=wrap;html=1;" value="Melihat Lapangan" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-14" parent="1" style="whiteSpace=wrap;html=1;" value="Melakukan Booking" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-15" parent="1" style="whiteSpace=wrap;html=1;" value="Cek Booking" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-16" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-14" style="endArrow=classic;dashed=1;html=1;rounded=0;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dFTd-aXnXE7ft_ytJutT-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="375" y="310" as="sourcePoint" />
+            <mxPoint x="510" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-21" connectable="0" parent="dFTd-aXnXE7ft_ytJutT-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0093" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-17" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-19" style="endArrow=classic;dashed=1;html=1;rounded=0;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="340" as="sourcePoint" />
+            <mxPoint x="505" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Melihat Informasi Boking&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="180" x="510" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-20" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-14" style="endArrow=classic;dashed=1;html=1;rounded=0;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dFTd-aXnXE7ft_ytJutT-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="310" as="sourcePoint" />
+            <mxPoint x="505" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-22" connectable="0" parent="dFTd-aXnXE7ft_ytJutT-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0453" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Mengisi Data Diri" vertex="1">
+          <mxGeometry height="70" width="180" x="510" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Customer" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Admin" vertex="1">
+          <mxGeometry height="30" width="60" x="5" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-33" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-39" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" target="dFTd-aXnXE7ft_ytJutT-38" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4386" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-36" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-41" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" target="dFTd-aXnXE7ft_ytJutT-40" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4134" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="710" />
+              <mxPoint x="80" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-37" edge="1" parent="1" source="dFTd-aXnXE7ft_ytJutT-42" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" target="dFTd-aXnXE7ft_ytJutT-43" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.03" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="760" />
+              <mxPoint x="80" y="600" />
+              <mxPoint x="70" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-38" parent="1" style="whiteSpace=wrap;html=1;" value="Login Admin" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-39" parent="1" style="whiteSpace=wrap;html=1;" value="Kelola Lapangan&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-40" parent="1" style="whiteSpace=wrap;html=1;" value="Kelola Jadwal" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-41" parent="1" style="whiteSpace=wrap;html=1;" value="Kelola Booking" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-42" parent="1" style="whiteSpace=wrap;html=1;" value="Kelola Pembayaran" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dFTd-aXnXE7ft_ytJutT-43" parent="1" style="whiteSpace=wrap;html=1;" value="Melihat Laporan" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="870" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
